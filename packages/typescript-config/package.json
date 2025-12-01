@@ -1,0 +1,14 @@
+{
+  "name": "@aladdin/typescript-config",
+  "version": "0.0.1",
+  "private": false,
+  "license": "PROPRIETARY",
+  "publishConfig": {
+    "registry": "http://35.76.28.0:4873/"
+  },
+  "exports": {
+    "./base.json": "./base.json",
+    "./nextjs.json": "./nextjs.json",
+    "./react-library.json": "./react-library.json"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "extends": "@aladdin/typescript-config/nextjs.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./*"],
+      "@aladdin/ui/*": ["../../packages/ui/src/*"]
+    },
+    "allowJs": false,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ]
+  },
+  "include": [
+    "next-env.d.ts",
+    "next.config.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts"
+  ],
+  "exclude": ["node_modules", ".open-next", ".open-next/**/*"]
+}
